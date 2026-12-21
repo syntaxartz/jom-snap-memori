@@ -1,0 +1,1 @@
+# jom-snap-memori
